@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cup Culture | Coffee & Moments</title>
+    <meta name="description"
+        content="Cup Culture — freshly brewed coffee, cold beverages, and fresh food in a warm, welcoming café.">
+    <meta property="og:title" content="Cup Culture | Coffee & Moments">
+    <meta property="og:description"
+        content="Crafted coffee, delicious food and unforgettable moments — all under one roof.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- ================================
+         NAVIGATION
+    ================================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="brand">
+                <a href="index.html" class="logo-link" aria-label="Cup Culture Home">
+                    <img src="images/logo.png" alt="Cup Culture logo" class="logo-mark" width="60" height="60">
+                    <span class="logo-text">Cup Culture</span>
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="order.html">Order</a></li>
+            </ul>
+
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================================
+         HERO
+    ================================= -->
+
+    <main id="main-content">
+
+        <section class="hero">
+
+            <div class="glow-blob blob-1"></div>
+            <div class="glow-blob blob-2"></div>
+
+            <div class="hero-content reveal">
+
+                <p class="hero-small">WELCOME TO CUP CULTURE</p>
+
+                <h2>
+                    Good Coffee.
+                    <br>
+                    Good Food.
+                    <br>
+                    Good Moments.
+                </h2>
+
+                <p>
+                    Crafted coffee, delicious food and unforgettable
+                    moments — all under one roof.
+                </p>
+
+                <a href="#coffee" class="button">Explore Our Coffee</a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================
+             INTRODUCTION
+        ================================= -->
+
+        <section class="intro reveal">
+
+            <p class="section-label">THE CUP CULTURE EXPERIENCE</p>
+
+            <h2>More than just <span>coffee.</span></h2>
+
+            <p class="intro-text">
+                From your first morning cappuccino to a late-night
+                chocolate cake, Cup Culture is made for slowing down,
+                meeting people and enjoying the little things.
+            </p>
+
+        </section>
+
+
+        <!-- ================================
+             HOT COFFEE
+        ================================= -->
+
+        <section class="products-section" id="coffee">
+
+            <div class="section-heading reveal">
+                <p class="section-label">OUR COFFEE</p>
+                <h2>Freshly brewed.</h2>
+                <p>Carefully prepared coffee made for every kind of mood.</p>
+            </div>
+
+            <div class="product-grid">
+
+                <div class="product-card reveal" data-category="hot">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=600&q=80"
+                            alt="Cappuccino" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cappuccino</h3>
+                        <p>Rich espresso, steamed milk and creamy foam.</p>
+                        <div class="product-bottom">
+                            <strong>₹140</strong>
+                            <button class="button add-to-cart" data-name="Cappuccino" data-price="140">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="hot">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=600&q=80"
+                            alt="Cafe Latte" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Café Latte</h3>
+                        <p>Smooth espresso blended with silky steamed milk.</p>
+                        <div class="product-bottom">
+                            <strong>₹150</strong>
+                            <button class="button add-to-cart" data-name="Café Latte" data-price="150">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="hot">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1572449043416-55f1f2c2e1d4?auto=format&fit=crop&w=600&q=75"
+                            alt="Chocolate Mocha" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chocolate Mocha</h3>
+                        <p>Espresso, chocolate and steamed milk.</p>
+                        <div class="product-bottom">
+                            <strong>₹170</strong>
+                            <button class="button add-to-cart" data-name="Chocolate Mocha" data-price="170">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="hot">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551030173-122aabc4489c?auto=format&fit=crop&w=600&q=80"
+                            alt="Americano coffee" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Americano</h3>
+                        <p>Bold espresso softened with hot water.</p>
+                        <div class="product-bottom">
+                            <strong>₹120</strong>
+                            <button class="button add-to-cart" data-name="Americano" data-price="120">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="hot">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80"
+                            alt="Caramel latte" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Caramel Latte</h3>
+                        <p>Creamy latte with a smooth caramel finish.</p>
+                        <div class="product-bottom">
+                            <strong>₹180</strong>
+                            <button class="button add-to-cart" data-name="Caramel Latte" data-price="180">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="hot">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=600&q=80"
+                            alt="Hot chocolate" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hot Chocolate</h3>
+                        <p>Thick, creamy chocolate topped with foam.</p>
+                        <div class="product-bottom">
+                            <strong>₹160</strong>
+                            <button class="button add-to-cart" data-name="Hot Chocolate" data-price="160">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================
+             COLD BEVERAGES
+        ================================= -->
+
+        <section class="dark-showcase">
+            <div class="showcase-content reveal">
+                <p class="section-label">COLD & REFRESHING</p>
+                <h2>Cool down. <br><span>Stay awhile.</span></h2>
+                <p>Iced coffees, creamy frappes and refreshing drinks for those warm afternoons.</p>
+            </div>
+        </section>
+
+        <section class="products-section cold-section">
+            <div class="product-grid">
+
+                <div class="product-card reveal" data-category="cold">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=600&q=80"
+                            alt="Iced coffee" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Iced Coffee</h3>
+                        <p>Chilled coffee served over ice.</p>
+                        <div class="product-bottom">
+                            <strong>₹160</strong>
+                            <button class="button add-to-cart" data-name="Iced Coffee" data-price="160">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="cold">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80"
+                            alt="Iced latte" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Iced Latte</h3>
+                        <p>Cold espresso with creamy milk and ice.</p>
+                        <div class="product-bottom">
+                            <strong>₹170</strong>
+                            <button class="button add-to-cart" data-name="Iced Latte" data-price="170">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="cold">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=600&q=80"
+                            alt="Caramel frappe" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Caramel Frappe</h3>
+                        <p>Blended coffee with caramel and ice.</p>
+                        <div class="product-bottom">
+                            <strong>₹190</strong>
+                            <button class="button add-to-cart" data-name="Caramel Frappe" data-price="190">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="cold">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=600&q=80"
+                            alt="Chocolate shake" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chocolate Shake</h3>
+                        <p>Thick chocolate shake topped with cream.</p>
+                        <div class="product-bottom">
+                            <strong>₹180</strong>
+                            <button class="button add-to-cart" data-name="Chocolate Shake" data-price="180">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="cold">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1553787499-6f0f0d0e7f5a?auto=format&fit=crop&w=600&q=80"
+                            alt="Strawberry shake" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Strawberry Shake</h3>
+                        <p>Creamy strawberry milkshake with fresh flavour.</p>
+                        <div class="product-bottom">
+                            <strong>₹180</strong>
+                            <button class="button add-to-cart" data-name="Strawberry Shake" data-price="180">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="cold">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=600&q=80"
+                            alt="Iced tea" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Lemon Iced Tea</h3>
+                        <p>Refreshing black tea with lemon and ice.</p>
+                        <div class="product-bottom">
+                            <strong>₹130</strong>
+                            <button class="button add-to-cart" data-name="Lemon Iced Tea" data-price="130">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================================
+             FOOD
+        ================================= -->
+
+        <section class="food-intro">
+            <div class="showcase-content reveal">
+                <p class="section-label">FROM OUR KITCHEN</p>
+                <h2>Something to <br><span>eat with that.</span></h2>
+                <p>Fresh sandwiches, warm desserts and little treats made to complete your coffee break.</p>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <div class="product-grid">
+
+                <div class="product-card reveal" data-category="food">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80"
+                            alt="Veg sandwich" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Veg Sandwich</h3>
+                        <p>Fresh vegetables, cheese and special sauce.</p>
+                        <div class="product-bottom">
+                            <strong>₹120</strong>
+                            <button class="button add-to-cart" data-name="Veg Sandwich" data-price="120">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="food">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80"
+                            alt="Chocolate cake" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chocolate Cake</h3>
+                        <p>Soft chocolate cake with rich frosting.</p>
+                        <div class="product-bottom">
+                            <strong>₹180</strong>
+                            <button class="button add-to-cart" data-name="Chocolate Cake" data-price="180">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="food">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80"
+                            alt="Chocolate brownie" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chocolate Brownie</h3>
+                        <p>Warm, fudgy and packed with chocolate.</p>
+                        <div class="product-bottom">
+                            <strong>₹130</strong>
+                            <button class="button add-to-cart" data-name="Chocolate Brownie" data-price="130">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="food">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80"
+                            alt="Butter croissant" width="600" height="450" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info">
+                        <h3>Butter Croissant</h3>
+                        <p>Golden, flaky and freshly baked.</p>
+                        <div class="product-bottom">
+                            <strong>₹110</strong>
+                            <button class="button add-to-cart" data-name="Butter Croissant" data-price="110">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================================
+             FINAL CTA
+        ================================= -->
+
+        <section class="final-cta reveal">
+            <p class="section-label">YOUR TABLE IS WAITING</p>
+            <h2>Come for the coffee. <br>Stay for the moments.</h2>
+            <a href="order.html" class="button">Order Something Delicious</a>
+        </section>
+
+    </main>
+
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Cup Culture. All rights reserved.</p>
+    </footer>
+
+    <a href="order.html#billing-area" class="floating-cart" id="floatingCart">
+        🛒 Go to Cart <span class="cart-badge" id="cartCount">0</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

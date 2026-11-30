@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order | Cup Culture</title>
+    <meta name="description" content="Place your order at Cup Culture — add your favourites to cart and checkout.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="brand">
+                <a href="index.html" class="logo-link" aria-label="Cup Culture Home">
+                    <img src="images/logo.png" alt="Cup Culture logo" class="logo-mark" width="60" height="60">
+                    <span class="logo-text">Cup Culture</span>
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="order.html" aria-current="page">Order</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section class="page-hero">
+            <div class="reveal">
+                <p class="section-label">YOUR CUP CULTURE CART</p>
+                <h2>Your cart & bill.</h2>
+            </div>
+        </section>
+
+        <!-- ============ CART + CHECKOUT ============ -->
+
+        <section id="billing-area">
+            <div class="form-section">
+
+                <div class="form-card reveal">
+
+                    <p class="section-label">YOUR CART (<span id="cart-count">0</span> ITEMS)</p>
+
+                    <div class="cart-panel">
+                        <div id="cart-items" class="cart-items">
+                            <p class="cart-empty">Nothing brewing here yet ☕</p>
+                        </div>
+
+                        <div id="checkoutDetails"><fieldset class="option-group">
+                            <legend>Order Type</legend>
+                            <div class="radio-row">
+                                <label class="radio-option">
+                                    <input type="radio" name="orderType" value="Dine In">
+                                    Dine In
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="orderType" value="Takeaway">
+                                    Takeaway
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="option-group">
+                            <legend>Payment Method</legend>
+                            <div class="radio-row">
+                                <label class="radio-option">
+                                    <input type="radio" name="paymentMethod" value="Cash">
+                                    Cash
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="paymentMethod" value="Card">
+                                    Card
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="paymentMethod" value="UPI">
+                                    UPI
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="order-total">
+                            <div class="row"><span>Subtotal</span><span id="cart-subtotal-amount">₹0</span></div>
+                            <div class="row"><span>Tax (5%)</span><span id="cart-tax-amount">₹0</span></div>
+                            <div class="row grand"><span>Total</span><span id="cart-total-amount">₹0</span></div>
+                        </div>
+                    </div>
+
+                    <form id="order-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-success-message="Your order has been placed! We'll confirm shortly.">
+                        <input type="hidden" id="cart-summary-input" name="order_summary">
+                        <input type="text" name="name" placeholder="Your name" required>
+                        <input type="tel" name="phone" placeholder="Phone number" required>
+                        <input type="text" name="address" placeholder="Delivery address (optional)">
+                        <button type="submit" class="button" id="placeOrderBtn" style="width:100%;">Place Order</button>
+                    </form>
+
+                    </div>
+
+                    <div id="billSection" style="display:none; margin-top:24px;">
+                        <div class="bill-paper" id="billContent"></div>
+                        <button type="button" class="button secondary" id="newOrderBtn" style="width:100%; margin-top:16px;">Start New Order</button>
+                    </div>
+
+                </div>
+
+                <div class="info-card reveal">
+                    <p class="section-label">HOW IT WORKS</p>
+                    <h3>Order in three steps</h3>
+                    <p>1. Browse the menu and add your favourites with the + button.</p>
+                    <p>2. Choose dine in or takeaway, pick a payment method, and enter your details.</p>
+                    <p>3. Review your bill and place your order. (Online order submission requires a configured form service.)</p>
+                    <br>
+                    <h3>Need it faster?</h3>
+                    <p>Call us directly at +91 6397805184 for immediate orders.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Cup Culture. All rights reserved.</p>
+    </footer>
+
+    <a href="order.html#billing-area" class="floating-cart" id="floatingCart">
+        🛒 Go to Cart <span class="cart-badge" id="cartCount">0</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

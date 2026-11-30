@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Cup Culture</title>
+    <meta name="description" content="Get in touch with Cup Culture — visit us, call us, or send a message.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header>
+        <nav class="navbar">
+            <div class="brand">
+                <a href="index.html" class="logo-link" aria-label="Cup Culture Home">
+                    <img src="images/logo.png" alt="Cup Culture logo" class="logo-mark" width="55" height="55">
+                    <span class="logo-text">Cup Culture</span>
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+                <li><a href="order.html">Order</a></li>
+            </ul>
+
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section class="page-hero">
+            <div class="reveal">
+                <p class="section-label">WE'D LOVE TO HEAR FROM YOU</p>
+                <h2>Get in touch.</h2>
+            </div>
+        </section>
+
+        <section>
+            <div class="form-section">
+
+                <div class="form-card reveal">
+                    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-success-message="Thank you! We'll get back to you soon.">
+                        <input type="text" name="name" placeholder="Your name" required>
+                        <input type="email" name="email" placeholder="Your email" required>
+                        <input type="tel" name="phone" placeholder="Phone number (optional)">
+                        <textarea name="message" placeholder="Your message" required></textarea>
+                        <button type="submit" class="button">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="info-card reveal">
+                    <p class="section-label">VISIT US</p>
+                    <h3>Cup Culture Café</h3>
+                    <p>Bidholi Chawk, near UPES, Dehradun</p>
+                    <p>Open daily: 10:00 AM – 10:00 PM</p>
+                    <br>
+                    <h3>Reach Us</h3>
+                    <p>Phone: +91 6397805184</p>
+                    <p>Email: hello@cupculture.com</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Cup Culture. All rights reserved.</p>
+    </footer>
+
+    <a href="order.html#billing-area" class="floating-cart" id="floatingCart">🛒 Go to Cart <span class="cart-badge" id="cartCount">0</span></a>
+    <script src="script.js"></script>
+</body>
+</html>
